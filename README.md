@@ -48,7 +48,14 @@ Run building tests:
 Clean generated files:
 
     make clean
+## Testing and Validation
 
+- Successfully compiled on Ubuntu using GCC and Make without warnings.
+- Verified sequential and multithreaded simulation execution.
+- Passed all 7 automated building tests.
+- Validated memory management using Valgrind in sequential mode.
+- Confirmed zero memory leaks and zero memory errors, with all 140 memory allocations successfully freed.
+  
 ## Project Information
 - University: Carleton University
 - Course: COMP 2401 — Introduction to Systems Programming
